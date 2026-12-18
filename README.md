@@ -1,7 +1,7 @@
 <h2>Hey, I'm <a href="#">Taghreed Basuny</a></h2>
 
 <p>
-I'm a Full Stack .NET Developer , Senior CS Student.
+I'm a Full Stack .NET Developer.
 </p>
 
 <p>
