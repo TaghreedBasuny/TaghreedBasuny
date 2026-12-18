@@ -1,4 +1,4 @@
-<h2>👋Hey, I'm <a href="#">Taghreed Basuny</a></h2>
+<h2>Hey, I'm <a href="#">Taghreed Basuny</a></h2>
 
 <p>
 I'm a Full Stack .NET Developer , Senior CS Student.
@@ -29,14 +29,14 @@ I'm a Full Stack .NET Developer , Senior CS Student.
 
 
 
-<h2>⚡️ Training & Certifications</h2>
+<h2>Training & Certifications</h2>
 <ul>
 <li> .NET Web Development – Information Technology Institute (ITI)</li>
 <li> Front-End Angular Track – Route Academy</li>
 <li> Mentorship Program – Deloitte</li>
 </ul>
 
-<h2>🥇 Achievements</h2>
+<h2>Achievements</h2>
 <ul>
 <li> Silver Medal – Huawei ICT Competition (Cloud Track) 2024</li>
 <li> NASA Space Apps Cairo 2025 – Global Hackathon Participant</li>
